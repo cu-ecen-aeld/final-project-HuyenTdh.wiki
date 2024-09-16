@@ -22,7 +22,7 @@ Controlling I/O ports in Kernel space.
 TBD: Will be updated if something is found
 
 # Source Code Organization
-Yocto Repository will be hosted at [[TBD]](https://github.com/HuyenTdh/bbb_yocto)
+Yocto Repository will be hosted at [https://github.com/HuyenTdh/bbb_yocto]
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
