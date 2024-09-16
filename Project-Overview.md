@@ -1,6 +1,7 @@
 # Overview
 Idea of the project is to connect Beaglebone Black I/O ports to LED and control those using dedicated device driver.
 
+![Project_arch](https://github.com/user-attachments/assets/d84d388f-4ebf-4cce-9aab-6b2354a9d669)
 
 
 # Target Build System
