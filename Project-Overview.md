@@ -30,4 +30,4 @@ ApplicationX code will be hosted in in a repository at [TBD]
 Huyen Do Van solo project
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/HuyenTdh/projects/4/views/7
