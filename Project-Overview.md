@@ -25,7 +25,7 @@ TBD: Will be updated if something is found
 # Source Code Organization
 Yocto Repository will be hosted at https://github.com/HuyenTdh/bbb_yocto
 
-ApplicationX code will be hosted in in a repository at [TBD]
+ApplicationX code will be hosted in in a repository at https://github.com/HuyenTdh/LED_control
 
 ## Team project members:
 Huyen Do Van solo project
